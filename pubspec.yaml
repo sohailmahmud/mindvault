@@ -37,7 +37,7 @@ dependencies:
   # State Management
   flutter_bloc: ^8.1.3
   bloc: ^8.1.2
-  equatable: ^2.0.5
+  equatable: ^2.0.8
   
   # Database
   objectbox: ^2.2.0
